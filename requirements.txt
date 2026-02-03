@@ -1,0 +1,14 @@
+flask==3.0.0
+transformers==4.36.2
+peft==0.7.1
+bitsandbytes==0.41.1
+safetensors==0.4.1
+accelerate==0.25.0
+pydantic==2.5.0
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.2.2+cu121
+torchvision==0.17.2+cu121
+torchaudio==2.2.2+cu121
+bitsandbytes
+numpy<2
+scipy<2
